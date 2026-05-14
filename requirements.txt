@@ -5,3 +5,4 @@ gunicorn
 pillow
 python-dotenv
 psycopg2-binary
+qrcode[pil]
